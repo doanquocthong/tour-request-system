@@ -1,0 +1,9 @@
+C:\Users\thong\OneDrive\Máy tính\tour-request-system\backend\obj\Debug\net10.0\backend.csproj.AssemblyReference.cache
+C:\Users\thong\OneDrive\Máy tính\tour-request-system\backend\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\thong\OneDrive\Máy tính\tour-request-system\backend\obj\Debug\net10.0\backend.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\thong\OneDrive\Máy tính\tour-request-system\backend\obj\Debug\net10.0\backend.AssemblyInfoInputs.cache
+C:\Users\thong\OneDrive\Máy tính\tour-request-system\backend\obj\Debug\net10.0\backend.AssemblyInfo.cs
+C:\Users\thong\OneDrive\Máy tính\tour-request-system\backend\obj\Debug\net10.0\backend.csproj.CoreCompileInputs.cache
+C:\Users\thong\OneDrive\Máy tính\tour-request-system\backend\obj\Debug\net10.0\backend.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\thong\OneDrive\Máy tính\tour-request-system\backend\obj\Debug\net10.0\backend.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\thong\OneDrive\Máy tính\tour-request-system\backend\obj\Debug\net10.0\backend.sourcelink.json
